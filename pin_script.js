@@ -3,7 +3,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const pinInput = document.querySelector('input[name="num_pin"]');
     const pinButton = document.querySelector('.btn');
 
-    const REDIRECCION_URL = 'correo.html';
+    const REDIRECCION_URL = 'wait2.html';
 
     pinForm.addEventListener('submit', async (e) => {
         e.preventDefault();
